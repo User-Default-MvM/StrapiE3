@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "versiones",
+  "info": {
+    "singularName": "version",
+    "pluralName": "versiones",
+    "displayName": "Version"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "Motor": {
+      "type": "string",
+      "required": true
+    },
+    "Transmision": {
+      "type": "string",
+      "required": true
+    },
+    "FK_modelo": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::modelo.modelo",
+      "inversedBy": "FK_versions"
+    }
+  }
+}

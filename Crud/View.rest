@@ -1,0 +1,16 @@
+# GET http://localhost:1337/api/versiones?filters[FK_modelo][documentId][$eq]=efasa486mxxzmqx02srewbbk
+# GET http://localhost:1337/api/marcas
+# GET http://localhost:1337/api/versiones?populate=*
+Authorization: bearer 05ad059715eedd6f4cc7b0ba4353f09e55ff4e5e57dd07a8503073ffcfb20d9b34042fb020a90a0d96865a2d705d749db45fb24bfa8f8e9bfebee53630dd4ede12d425bd06b64e50f2db844729db12c6fa024d33069a601f8dde3adb39368ce57ca8e944c241941ba0c269362731b15e69ac3a6ef21a95db53ecad05901ee853
+Content-Type: application/json
+
+// listar todos los modelos de una marca especifica
+    // GET http://localhost:1337/api/modelos?filters[FK_marca][documentId][$eq]=d8o0jisrgm7tx74kb6i3spag
+
+// obtener  las versiones de un modelo especifico
+    // GET http://localhost:1337/api/versiones?filters[FK_modelo][documentId][$eq]=efasa486mxxzmqx02srewbbk
+
+// consultar la informacion de un modelo, version o marca especifica
+    # GET http://localhost:1337/api/marcas/
+    # GET http://localhost:1337/api/modelos/
+    # GET http://localhost:1337/api/versiones/
